@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+aside nav::-webkit-scrollbar {
+  width: 5px; /* Thin width */
+}
+
+aside nav {
+  scrollbar-width: thin;
+  scrollbar-color: #c6c5c5 #f6f2f2; /* Thumb and track color */
+}
